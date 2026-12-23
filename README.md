@@ -1,4 +1,5 @@
 
-![nya](https://files.catbox.moe/mxd4w3.jpg) 
-vigil ou eliz he / she prns girlboy foxgirl in love with his dog boy  Taiwan, Iceland && romano kin (doubles can interact) 
-my main interests are hetalia / latinhetalia && umamusume pls interact if you also like them and stuff, awkward at meeting new people
+![nya](https://files.catbox.moe/166pkm.png) 
+vigil or cyan she it I like hetalia / lh zato I love the world and everything in it and. other stuff 
+
+uhm oti I'm mostly hanging out with my friends but if you think I'm cool talk to me
